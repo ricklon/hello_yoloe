@@ -1,0 +1,28 @@
+[project]
+name = "hello-yoloe"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "clip",
+    "ftfy>=6.3.1",
+    "numpy>=2.3.2",
+    "opencv-python>=4.11.0.86",
+    "pillow>=11.3.0",
+    "regex>=2025.7.34",
+    "torch>=2.7.1",
+    "torchvision>=0.22.1",
+    "ultralytics[explorer]>=8.3.174",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "flake8>=7.3.0",
+    "mypy>=1.17.1",
+    "pytest>=8.4.1",
+]
+
+[tool.uv.sources]
+clip = { git = "https://github.com/ultralytics/CLIP.git" }
